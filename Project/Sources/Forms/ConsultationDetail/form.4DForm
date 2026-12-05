@@ -1,0 +1,299 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "variable",
+  "windowSizingY": "variable",
+  "windowMinWidth": 740,
+  "windowMinHeight": 720,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 16,
+  "bottomMargin": 16,
+  "events": [
+    "onLoad",
+    "onValidate",
+    "onClick"
+  ],
+  "windowTitle": "相談記録",
+  "destination": "detailScreen",
+  "colorScheme": "light",
+  "geometryStamp": 1,
+  "pages": [
+    {
+      "objects": {
+        "t_who": {
+          "type": "text",
+          "left": 20,
+          "top": 12,
+          "width": 500,
+          "height": 20,
+          "text": "",
+          "fontSize": 12,
+          "fontBold": true,
+          "fontColor": "#33475B"
+        },
+        "bSave": {
+          "type": "button",
+          "left": 560,
+          "top": 660,
+          "width": 80,
+          "height": 26,
+          "text": "保存",
+          "method": "ObjectMethods/bSave.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bExport": {
+          "type": "button",
+          "left": 450,
+          "top": 660,
+          "width": 100,
+          "height": 26,
+          "text": "記録表を出力",
+          "method": "ObjectMethods/bExport.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bClose": {
+          "type": "button",
+          "left": 648,
+          "top": 660,
+          "width": 72,
+          "height": 26,
+          "text": "閉じる",
+          "method": "ObjectMethods/bClose.4dm",
+          "events": [
+            "onClick"
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "l_date": {
+          "type": "text",
+          "left": 20,
+          "top": 52,
+          "width": 80,
+          "height": 20,
+          "text": "日付",
+          "fontSize": 12
+        },
+        "i_date": {
+          "type": "input",
+          "left": 100,
+          "top": 50,
+          "width": 130,
+          "height": 24,
+          "dataSource": "Form.consultDate",
+          "enterable": true,
+          "dataSourceTypeHint": "date",
+          "dateFormat": "systemShort"
+        },
+        "l_time": {
+          "type": "text",
+          "left": 250,
+          "top": 52,
+          "width": 80,
+          "height": 20,
+          "text": "開始時刻",
+          "fontSize": 12
+        },
+        "i_time": {
+          "type": "input",
+          "left": 330,
+          "top": 50,
+          "width": 100,
+          "height": 24,
+          "dataSource": "Form.startTime",
+          "enterable": true,
+          "dataSourceTypeHint": "time",
+          "timeFormat": "HH_MM"
+        },
+        "l_format": {
+          "type": "text",
+          "left": 450,
+          "top": 52,
+          "width": 60,
+          "height": 20,
+          "text": "形態",
+          "fontSize": 12
+        },
+        "i_format": {
+          "type": "input",
+          "left": 510,
+          "top": 50,
+          "width": 90,
+          "height": 24,
+          "dataSource": "Form.format",
+          "enterable": true,
+          "choiceList": [
+            "来所",
+            "電話",
+            "同行"
+          ],
+          "saveAs": "value"
+        },
+        "l_staff": {
+          "type": "text",
+          "left": 20,
+          "top": 84,
+          "width": 80,
+          "height": 20,
+          "text": "担当者",
+          "fontSize": 12
+        },
+        "i_staff": {
+          "type": "combo",
+          "left": 100,
+          "top": 82,
+          "width": 140,
+          "height": 24,
+          "dataSource": "Form.staff",
+          "enterable": true,
+          "choiceList": [
+            "山田",
+            "加藤",
+            "佐々木",
+            "酒井",
+            "里村",
+            "太田",
+            "小田",
+            "小池",
+            "吉田",
+            "菊池"
+          ]
+        },
+        "l_content": {
+          "type": "text",
+          "left": 20,
+          "top": 116,
+          "width": 80,
+          "height": 20,
+          "text": "内容",
+          "fontSize": 12
+        },
+        "i_content": {
+          "type": "input",
+          "left": 100,
+          "top": 114,
+          "width": 600,
+          "height": 110,
+          "dataSource": "Form.content",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "soapBg": {
+          "type": "rectangle",
+          "left": 20,
+          "top": 236,
+          "width": 700,
+          "height": 320,
+          "fillColor": "#FBFCFE"
+        },
+        "t_soap": {
+          "type": "text",
+          "left": 30,
+          "top": 242,
+          "width": 80,
+          "height": 20,
+          "text": "SOAP",
+          "fontSize": 13,
+          "fontBold": true
+        },
+        "l_s": {
+          "type": "text",
+          "left": 30,
+          "top": 270,
+          "width": 160,
+          "height": 20,
+          "text": "S（Subjective）",
+          "fontSize": 12
+        },
+        "i_soapS": {
+          "type": "input",
+          "left": 30,
+          "top": 292,
+          "width": 680,
+          "height": 60,
+          "dataSource": "Form.soapS",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "l_o": {
+          "type": "text",
+          "left": 30,
+          "top": 358,
+          "width": 160,
+          "height": 20,
+          "text": "O（Objective）",
+          "fontSize": 12
+        },
+        "i_soapO": {
+          "type": "input",
+          "left": 30,
+          "top": 380,
+          "width": 680,
+          "height": 60,
+          "dataSource": "Form.soapO",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "l_a": {
+          "type": "text",
+          "left": 30,
+          "top": 446,
+          "width": 160,
+          "height": 20,
+          "text": "A（Assessment）",
+          "fontSize": 12
+        },
+        "i_soapA": {
+          "type": "input",
+          "left": 30,
+          "top": 468,
+          "width": 680,
+          "height": 60,
+          "dataSource": "Form.soapA",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "l_p": {
+          "type": "text",
+          "left": 30,
+          "top": 534,
+          "width": 160,
+          "height": 20,
+          "text": "P（Plan）",
+          "fontSize": 12
+        },
+        "i_soapP": {
+          "type": "input",
+          "left": 30,
+          "top": 556,
+          "width": 680,
+          "height": 60,
+          "dataSource": "Form.soapP",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        }
+      }
+    }
+  ],
+  "method": "method.4dm",
+  "formClass": "ConsultationDetailForm"
+}

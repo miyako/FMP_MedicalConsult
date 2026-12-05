@@ -1,0 +1,1086 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "variable",
+  "windowSizingY": "variable",
+  "windowMinWidth": 1000,
+  "windowMinHeight": 680,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 16,
+  "bottomMargin": 16,
+  "events": [
+    "onLoad",
+    "onValidate",
+    "onClick",
+    "onDoubleClick",
+    "onSelectionChange",
+    "onPageChange"
+  ],
+  "windowTitle": "アセスメントシート",
+  "destination": "detailScreen",
+  "colorScheme": "light",
+  "geometryStamp": 1,
+  "pages": [
+    {
+      "objects": {
+        "tabMain": {
+          "type": "tab",
+          "left": 20,
+          "top": 10,
+          "width": 560,
+          "height": 28,
+          "labels": [
+            "基本情報",
+            "アセスメント",
+            "相談記録",
+            "課題"
+          ],
+          "action": "gotoPage"
+        },
+        "t_consultantNo": {
+          "type": "text",
+          "left": 600,
+          "top": 14,
+          "width": 90,
+          "height": 20,
+          "text": "相談者ID: ",
+          "fontSize": 12
+        },
+        "i_no_display": {
+          "type": "input",
+          "left": 690,
+          "top": 12,
+          "width": 60,
+          "height": 24,
+          "dataSource": "Form.consultantNo",
+          "enterable": false,
+          "dataSourceTypeHint": "integer",
+          "focusable": false,
+          "hideFocusRing": true
+        },
+        "bSave": {
+          "type": "button",
+          "left": 820,
+          "top": 620,
+          "width": 80,
+          "height": 26,
+          "text": "保存",
+          "method": "ObjectMethods/bSave.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bClose": {
+          "type": "button",
+          "left": 908,
+          "top": 620,
+          "width": 72,
+          "height": 26,
+          "text": "閉じる",
+          "method": "ObjectMethods/bClose.4dm",
+          "events": [
+            "onClick"
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "l_consultantNo": {
+          "type": "text",
+          "left": 30,
+          "top": 63,
+          "width": 140,
+          "height": 20,
+          "text": "相談者ID",
+          "fontSize": 12
+        },
+        "i_consultantNo": {
+          "type": "input",
+          "left": 170,
+          "top": 60,
+          "width": 80,
+          "height": 24,
+          "dataSource": "Form.consultantNo",
+          "enterable": false,
+          "dataSourceTypeHint": "integer",
+          "focusable": false,
+          "hideFocusRing": true
+        },
+        "l_name": {
+          "type": "text",
+          "left": 30,
+          "top": 95,
+          "width": 140,
+          "height": 20,
+          "text": "氏名",
+          "fontSize": 12
+        },
+        "i_name": {
+          "type": "input",
+          "left": 170,
+          "top": 92,
+          "width": 200,
+          "height": 24,
+          "dataSource": "Form.name",
+          "enterable": true
+        },
+        "l_nameKana": {
+          "type": "text",
+          "left": 30,
+          "top": 127,
+          "width": 140,
+          "height": 20,
+          "text": "氏名かな",
+          "fontSize": 12
+        },
+        "i_nameKana": {
+          "type": "input",
+          "left": 170,
+          "top": 124,
+          "width": 200,
+          "height": 24,
+          "dataSource": "Form.nameKana",
+          "enterable": true
+        },
+        "l_birthDate": {
+          "type": "text",
+          "left": 30,
+          "top": 159,
+          "width": 140,
+          "height": 20,
+          "text": "生年月日",
+          "fontSize": 12
+        },
+        "i_birthDate": {
+          "type": "input",
+          "left": 170,
+          "top": 156,
+          "width": 130,
+          "height": 24,
+          "dataSource": "Form.birthDate",
+          "enterable": true,
+          "dataSourceTypeHint": "date",
+          "dateFormat": "systemShort"
+        },
+        "l_age": {
+          "type": "text",
+          "left": 30,
+          "top": 191,
+          "width": 140,
+          "height": 20,
+          "text": "年齢",
+          "fontSize": 12
+        },
+        "i_age": {
+          "type": "input",
+          "left": 170,
+          "top": 188,
+          "width": 80,
+          "height": 24,
+          "dataSource": "Form.age",
+          "enterable": true,
+          "dataSourceTypeHint": "integer"
+        },
+        "l_gender": {
+          "type": "text",
+          "left": 30,
+          "top": 223,
+          "width": 140,
+          "height": 20,
+          "text": "性別",
+          "fontSize": 12
+        },
+        "i_gender": {
+          "type": "input",
+          "left": 170,
+          "top": 220,
+          "width": 80,
+          "height": 24,
+          "dataSource": "Form.gender",
+          "enterable": true
+        },
+        "l_tel": {
+          "type": "text",
+          "left": 30,
+          "top": 255,
+          "width": 140,
+          "height": 20,
+          "text": "電話番号",
+          "fontSize": 12
+        },
+        "i_tel": {
+          "type": "input",
+          "left": 170,
+          "top": 252,
+          "width": 160,
+          "height": 24,
+          "dataSource": "Form.tel",
+          "enterable": true
+        },
+        "l_postalCode": {
+          "type": "text",
+          "left": 30,
+          "top": 287,
+          "width": 140,
+          "height": 20,
+          "text": "郵便番号",
+          "fontSize": 12
+        },
+        "i_postalCode": {
+          "type": "input",
+          "left": 170,
+          "top": 284,
+          "width": 100,
+          "height": 24,
+          "dataSource": "Form.postalCode",
+          "enterable": true
+        },
+        "l_address": {
+          "type": "text",
+          "left": 30,
+          "top": 319,
+          "width": 140,
+          "height": 20,
+          "text": "住所",
+          "fontSize": 12
+        },
+        "i_address": {
+          "type": "input",
+          "left": 170,
+          "top": 316,
+          "width": 420,
+          "height": 24,
+          "dataSource": "Form.address",
+          "enterable": true
+        },
+        "l_receptionDate": {
+          "type": "text",
+          "left": 30,
+          "top": 351,
+          "width": 140,
+          "height": 20,
+          "text": "受付日",
+          "fontSize": 12
+        },
+        "i_receptionDate": {
+          "type": "input",
+          "left": 170,
+          "top": 348,
+          "width": 130,
+          "height": 24,
+          "dataSource": "Form.receptionDate",
+          "enterable": true,
+          "dataSourceTypeHint": "date",
+          "dateFormat": "systemShort"
+        },
+        "l_staff": {
+          "type": "text",
+          "left": 30,
+          "top": 383,
+          "width": 140,
+          "height": 20,
+          "text": "担当者",
+          "fontSize": 12
+        },
+        "i_staff": {
+          "type": "input",
+          "left": 170,
+          "top": 380,
+          "width": 120,
+          "height": 24,
+          "dataSource": "Form.staff",
+          "enterable": true
+        },
+        "l_route": {
+          "type": "text",
+          "left": 30,
+          "top": 415,
+          "width": 140,
+          "height": 20,
+          "text": "当初相談経路",
+          "fontSize": 12
+        },
+        "i_route": {
+          "type": "input",
+          "left": 170,
+          "top": 412,
+          "width": 120,
+          "height": 24,
+          "dataSource": "Form.route",
+          "enterable": true
+        },
+        "l_chiefComplaint": {
+          "type": "text",
+          "left": 30,
+          "top": 447,
+          "width": 140,
+          "height": 20,
+          "text": "主訴",
+          "fontSize": 12
+        },
+        "i_chiefComplaint": {
+          "type": "input",
+          "left": 170,
+          "top": 444,
+          "width": 420,
+          "height": 24,
+          "dataSource": "Form.chiefComplaint",
+          "enterable": true
+        },
+        "l_topics": {
+          "type": "text",
+          "left": 30,
+          "top": 480,
+          "width": 140,
+          "height": 20,
+          "text": "相談内容",
+          "fontSize": 12
+        },
+        "i_topics": {
+          "type": "input",
+          "left": 170,
+          "top": 478,
+          "width": 560,
+          "height": 90,
+          "dataSource": "Form.consultationTopics",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "l_dup": {
+          "type": "text",
+          "left": 30,
+          "top": 578,
+          "width": 140,
+          "height": 20,
+          "text": "氏名（重複検索用）",
+          "fontSize": 12
+        },
+        "i_dup": {
+          "type": "input",
+          "left": 170,
+          "top": 576,
+          "width": 200,
+          "height": 24,
+          "dataSource": "Form.duplicateNameSearch",
+          "enterable": true,
+          "dataSourceTypeHint": "text"
+        }
+      }
+    },
+    {
+      "objects": {
+        "g_family": {
+          "type": "groupBox",
+          "left": 20,
+          "top": 56,
+          "width": 480,
+          "height": 210,
+          "text": "家族状況"
+        },
+        "l_familyMarital": {
+          "type": "text",
+          "left": -90,
+          "top": 95,
+          "width": 140,
+          "height": 20,
+          "text": "婚姻状況",
+          "fontSize": 12
+        },
+        "i_familyMarital": {
+          "type": "input",
+          "left": 50,
+          "top": 92,
+          "width": 140,
+          "height": 24,
+          "dataSource": "Form.familyMarital",
+          "enterable": true
+        },
+        "l_familyChildren": {
+          "type": "text",
+          "left": -90,
+          "top": 127,
+          "width": 140,
+          "height": 20,
+          "text": "子ども有無",
+          "fontSize": 12
+        },
+        "i_familyChildren": {
+          "type": "input",
+          "left": 50,
+          "top": 124,
+          "width": 100,
+          "height": 24,
+          "dataSource": "Form.familyChildren",
+          "enterable": true
+        },
+        "l_familyDependents": {
+          "type": "text",
+          "left": -90,
+          "top": 159,
+          "width": 140,
+          "height": 20,
+          "text": "子ども扶養",
+          "fontSize": 12
+        },
+        "i_familyDependents": {
+          "type": "input",
+          "left": 50,
+          "top": 156,
+          "width": 100,
+          "height": 24,
+          "dataSource": "Form.familyDependents",
+          "enterable": true
+        },
+        "l_famdetail": {
+          "type": "text",
+          "left": 50,
+          "top": 190,
+          "width": 100,
+          "height": 20,
+          "text": "詳細",
+          "fontSize": 12
+        },
+        "i_famdetail": {
+          "type": "input",
+          "left": 150,
+          "top": 188,
+          "width": 330,
+          "height": 70,
+          "dataSource": "Form.familyDetail",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "g_econ": {
+          "type": "groupBox",
+          "left": 520,
+          "top": 56,
+          "width": 480,
+          "height": 210,
+          "text": "経済状況"
+        },
+        "l_economyHouseholdIncome": {
+          "type": "text",
+          "left": 410,
+          "top": 95,
+          "width": 140,
+          "height": 20,
+          "text": "世帯収入",
+          "fontSize": 12
+        },
+        "i_economyHouseholdIncome": {
+          "type": "input",
+          "left": 550,
+          "top": 92,
+          "width": 200,
+          "height": 24,
+          "dataSource": "Form.economyHouseholdIncome",
+          "enterable": true
+        },
+        "l_economySelfIncome": {
+          "type": "text",
+          "left": 410,
+          "top": 127,
+          "width": 140,
+          "height": 20,
+          "text": "本人収入有無",
+          "fontSize": 12
+        },
+        "i_economySelfIncome": {
+          "type": "input",
+          "left": 550,
+          "top": 124,
+          "width": 100,
+          "height": 24,
+          "dataSource": "Form.economySelfIncome",
+          "enterable": true
+        },
+        "l_economyIncomeType": {
+          "type": "text",
+          "left": 410,
+          "top": 159,
+          "width": 140,
+          "height": 20,
+          "text": "収入種類",
+          "fontSize": 12
+        },
+        "i_economyIncomeType": {
+          "type": "input",
+          "left": 550,
+          "top": 156,
+          "width": 160,
+          "height": 24,
+          "dataSource": "Form.economyIncomeType",
+          "enterable": true
+        },
+        "l_incmon": {
+          "type": "text",
+          "left": 550,
+          "top": 190,
+          "width": 60,
+          "height": 20,
+          "text": "月額",
+          "fontSize": 12
+        },
+        "i_incmon": {
+          "type": "input",
+          "left": 610,
+          "top": 188,
+          "width": 300,
+          "height": 70,
+          "dataSource": "Form.economyIncomeMonthly",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "l_economyDebt": {
+          "type": "text",
+          "left": 410,
+          "top": 271,
+          "width": 140,
+          "height": 20,
+          "text": "債務有無",
+          "fontSize": 12
+        },
+        "i_economyDebt": {
+          "type": "input",
+          "left": 550,
+          "top": 268,
+          "width": 100,
+          "height": 24,
+          "dataSource": "Form.economyDebt",
+          "enterable": true
+        },
+        "l_debt": {
+          "type": "text",
+          "left": 550,
+          "top": 300,
+          "width": 80,
+          "height": 20,
+          "text": "債務詳細",
+          "fontSize": 12
+        },
+        "i_debt": {
+          "type": "input",
+          "left": 630,
+          "top": 298,
+          "width": 280,
+          "height": 60,
+          "dataSource": "Form.economyDebtDetail",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "g_job": {
+          "type": "groupBox",
+          "left": 20,
+          "top": 280,
+          "width": 480,
+          "height": 190,
+          "text": "職業"
+        },
+        "l_jobStatus": {
+          "type": "text",
+          "left": -90,
+          "top": 319,
+          "width": 140,
+          "height": 20,
+          "text": "就労状況",
+          "fontSize": 12
+        },
+        "i_jobStatus": {
+          "type": "input",
+          "left": 50,
+          "top": 316,
+          "width": 200,
+          "height": 24,
+          "dataSource": "Form.jobStatus",
+          "enterable": true
+        },
+        "l_occupation": {
+          "type": "text",
+          "left": -90,
+          "top": 351,
+          "width": 140,
+          "height": 20,
+          "text": "職業",
+          "fontSize": 12
+        },
+        "i_occupation": {
+          "type": "input",
+          "left": 50,
+          "top": 348,
+          "width": 200,
+          "height": 24,
+          "dataSource": "Form.occupation",
+          "enterable": true
+        },
+        "l_jobDuties": {
+          "type": "text",
+          "left": -90,
+          "top": 383,
+          "width": 140,
+          "height": 20,
+          "text": "業務内容",
+          "fontSize": 12
+        },
+        "i_jobDuties": {
+          "type": "input",
+          "left": 50,
+          "top": 380,
+          "width": 200,
+          "height": 24,
+          "dataSource": "Form.jobDuties",
+          "enterable": true
+        },
+        "l_employmentType": {
+          "type": "text",
+          "left": -90,
+          "top": 415,
+          "width": 140,
+          "height": 20,
+          "text": "雇用形態",
+          "fontSize": 12
+        },
+        "i_employmentType": {
+          "type": "input",
+          "left": 50,
+          "top": 412,
+          "width": 160,
+          "height": 24,
+          "dataSource": "Form.employmentType",
+          "enterable": true
+        },
+        "l_workYears": {
+          "type": "text",
+          "left": -90,
+          "top": 447,
+          "width": 140,
+          "height": 20,
+          "text": "勤務期間(年)",
+          "fontSize": 12
+        },
+        "i_workYears": {
+          "type": "input",
+          "left": 50,
+          "top": 444,
+          "width": 80,
+          "height": 24,
+          "dataSource": "Form.workYears",
+          "enterable": true,
+          "dataSourceTypeHint": "integer"
+        },
+        "l_workMonths": {
+          "type": "text",
+          "left": 60,
+          "top": 447,
+          "width": 140,
+          "height": 20,
+          "text": "勤務期間(月)",
+          "fontSize": 12
+        },
+        "i_workMonths": {
+          "type": "input",
+          "left": 200,
+          "top": 444,
+          "width": 80,
+          "height": 24,
+          "dataSource": "Form.workMonths",
+          "enterable": true,
+          "dataSourceTypeHint": "integer"
+        },
+        "g_urg": {
+          "type": "groupBox",
+          "left": 520,
+          "top": 280,
+          "width": 480,
+          "height": 130,
+          "text": "緊急支援"
+        },
+        "l_urgentNeeded": {
+          "type": "text",
+          "left": 410,
+          "top": 319,
+          "width": 140,
+          "height": 20,
+          "text": "必要性有無",
+          "fontSize": 12
+        },
+        "i_urgentNeeded": {
+          "type": "input",
+          "left": 550,
+          "top": 316,
+          "width": 100,
+          "height": 24,
+          "dataSource": "Form.urgentNeeded",
+          "enterable": true
+        },
+        "l_urgdet": {
+          "type": "text",
+          "left": 550,
+          "top": 348,
+          "width": 60,
+          "height": 20,
+          "text": "詳細",
+          "fontSize": 12
+        },
+        "i_urgdet": {
+          "type": "input",
+          "left": 610,
+          "top": 346,
+          "width": 300,
+          "height": 60,
+          "dataSource": "Form.urgentDetail",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "g_health": {
+          "type": "groupBox",
+          "left": 20,
+          "top": 490,
+          "width": 980,
+          "height": 130,
+          "text": "健康・その他"
+        },
+        "l_health": {
+          "type": "text",
+          "left": 50,
+          "top": 522,
+          "width": 100,
+          "height": 20,
+          "text": "健康特記事項",
+          "fontSize": 12
+        },
+        "i_health": {
+          "type": "input",
+          "left": 150,
+          "top": 520,
+          "width": 560,
+          "height": 90,
+          "dataSource": "Form.healthNotes",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "l_issuenote": {
+          "type": "text",
+          "left": 730,
+          "top": 522,
+          "width": 80,
+          "height": 20,
+          "text": "課題備考",
+          "fontSize": 12
+        },
+        "i_issuenote": {
+          "type": "input",
+          "left": 810,
+          "top": 520,
+          "width": 170,
+          "height": 90,
+          "dataSource": "Form.issueNotes",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        }
+      }
+    },
+    {
+      "objects": {
+        "lbConsultations": {
+          "type": "listbox",
+          "left": 20,
+          "top": 56,
+          "width": 960,
+          "height": 480,
+          "dataSource": "Form.consultations",
+          "listboxType": "collection",
+          "resizingMode": "legacy",
+          "rowHeight": "26px",
+          "verticalAlign": "middle",
+          "scrollbarHorizontal": "hidden",
+          "columns": [
+            {
+              "name": "date",
+              "dataSource": "This.consultDate",
+              "width": 100,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_date",
+                "text": "日付"
+              },
+              "dataSourceTypeHint": "date",
+              "enterable": false
+            },
+            {
+              "name": "time",
+              "dataSource": "This.startTime",
+              "width": 80,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_time",
+                "text": "時刻"
+              },
+              "dataSourceTypeHint": "time",
+              "enterable": false
+            },
+            {
+              "name": "format",
+              "dataSource": "This.format",
+              "width": 70,
+              "minWidth": 70,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_format",
+                "text": "形態"
+              },
+              "enterable": false
+            },
+            {
+              "name": "staff",
+              "dataSource": "This.staff",
+              "width": 90,
+              "minWidth": 90,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_staff",
+                "text": "担当者"
+              },
+              "enterable": false
+            },
+            {
+              "name": "soapS",
+              "dataSource": "This.soapS",
+              "width": 140,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_soapS",
+                "text": "S"
+              },
+              "enterable": false
+            },
+            {
+              "name": "soapO",
+              "dataSource": "This.soapO",
+              "width": 140,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_soapO",
+                "text": "O"
+              },
+              "enterable": false
+            },
+            {
+              "name": "soapA",
+              "dataSource": "This.soapA",
+              "width": 140,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_soapA",
+                "text": "A"
+              },
+              "enterable": false
+            },
+            {
+              "name": "soapP",
+              "dataSource": "This.soapP",
+              "width": 140,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_soapP",
+                "text": "P"
+              },
+              "enterable": false
+            },
+            {
+              "name": "content",
+              "dataSource": "This.content",
+              "width": 200,
+              "minWidth": 140,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_content",
+                "text": "内容"
+              },
+              "wordwrap": "normal",
+              "enterable": false
+            }
+          ],
+          "currentItemSource": "Form.selectedConsultation"
+        },
+        "bNewConsultation": {
+          "type": "button",
+          "left": 20,
+          "top": 550,
+          "width": 110,
+          "height": 26,
+          "text": "新規記録",
+          "method": "ObjectMethods/bNewConsultation.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bEditConsultation": {
+          "type": "button",
+          "left": 140,
+          "top": 550,
+          "width": 80,
+          "height": 26,
+          "text": "編集",
+          "method": "ObjectMethods/bEditConsultation.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bDeleteConsultation": {
+          "type": "button",
+          "left": 230,
+          "top": 550,
+          "width": 80,
+          "height": 26,
+          "text": "削除",
+          "method": "ObjectMethods/bDeleteConsultation.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bExportConsultation": {
+          "type": "button",
+          "left": 320,
+          "top": 550,
+          "width": 110,
+          "height": 26,
+          "text": "記録表を出力",
+          "method": "ObjectMethods/bExportConsultation.4dm",
+          "events": [
+            "onClick"
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "lbIssues": {
+          "type": "listbox",
+          "left": 20,
+          "top": 56,
+          "width": 960,
+          "height": 480,
+          "dataSource": "Form.issues",
+          "listboxType": "collection",
+          "resizingMode": "legacy",
+          "rowHeight": "26px",
+          "verticalAlign": "middle",
+          "scrollbarHorizontal": "hidden",
+          "columns": [
+            {
+              "name": "issue",
+              "dataSource": "This.issue",
+              "width": 220,
+              "minWidth": 160,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_issue",
+                "text": "課題"
+              },
+              "enterable": false
+            },
+            {
+              "name": "plan",
+              "dataSource": "This.plan",
+              "width": 220,
+              "minWidth": 160,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_plan",
+                "text": "プラン"
+              },
+              "enterable": false
+            },
+            {
+              "name": "detail",
+              "dataSource": "This.detail",
+              "width": 220,
+              "minWidth": 160,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_detail",
+                "text": "詳細"
+              },
+              "enterable": false
+            },
+            {
+              "name": "note",
+              "dataSource": "This.note",
+              "width": 220,
+              "minWidth": 160,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_note",
+                "text": "備考"
+              },
+              "enterable": false
+            }
+          ],
+          "currentItemSource": "Form.selectedIssue"
+        },
+        "bNewIssue": {
+          "type": "button",
+          "left": 20,
+          "top": 550,
+          "width": 110,
+          "height": 26,
+          "text": "新規課題",
+          "method": "ObjectMethods/bNewIssue.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bEditIssue": {
+          "type": "button",
+          "left": 140,
+          "top": 550,
+          "width": 80,
+          "height": 26,
+          "text": "編集",
+          "method": "ObjectMethods/bEditIssue.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bDeleteIssue": {
+          "type": "button",
+          "left": 230,
+          "top": 550,
+          "width": 80,
+          "height": 26,
+          "text": "削除",
+          "method": "ObjectMethods/bDeleteIssue.4dm",
+          "events": [
+            "onClick"
+          ]
+        }
+      }
+    }
+  ],
+  "method": "method.4dm",
+  "formClass": "ConsultantDetailForm"
+}

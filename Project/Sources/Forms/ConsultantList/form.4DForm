@@ -1,0 +1,216 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "variable",
+  "windowSizingY": "variable",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 16,
+  "bottomMargin": 16,
+  "events": [
+    "onLoad",
+    "onValidate",
+    "onClick",
+    "onDoubleClick",
+    "onTimer",
+    "onSelectionChange",
+    "onDataChange"
+  ],
+  "windowTitle": "相談者一覧",
+  "destination": "detailScreen",
+  "colorScheme": "light",
+  "geometryStamp": 1,
+  "pages": [
+    {
+      "objects": {
+        "bg": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 780,
+          "height": 540,
+          "fillColor": "#F5F7FA"
+        },
+        "lblTitle": {
+          "type": "text",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 24,
+          "text": "相談者一覧",
+          "fontSize": 16,
+          "fontBold": true
+        },
+        "lblSearch": {
+          "type": "text",
+          "left": 20,
+          "top": 46,
+          "width": 60,
+          "height": 20,
+          "text": "検索:",
+          "fontSize": 12
+        },
+        "Input": {
+          "type": "input",
+          "left": 80,
+          "top": 44,
+          "width": 220,
+          "height": 24,
+          "dataSource": "Form.search",
+          "enterable": true,
+          "dataSourceTypeHint": "text",
+          "method": "ObjectMethods/Input.4dm",
+          "events": [
+            "onAfterKeystroke"
+          ]
+        },
+        "bSearch": {
+          "type": "button",
+          "left": 310,
+          "top": 42,
+          "width": 70,
+          "height": 26,
+          "text": "検索",
+          "method": "ObjectMethods/bSearch.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bNew": {
+          "type": "button",
+          "left": 640,
+          "top": 14,
+          "width": 60,
+          "height": 26,
+          "text": "新規",
+          "method": "ObjectMethods/bNew.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bEdit": {
+          "type": "button",
+          "left": 706,
+          "top": 14,
+          "width": 60,
+          "height": 26,
+          "text": "編集",
+          "method": "ObjectMethods/bEdit.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "bDelete": {
+          "type": "button",
+          "left": 640,
+          "top": 46,
+          "width": 60,
+          "height": 26,
+          "text": "削除",
+          "method": "ObjectMethods/bDelete.4dm",
+          "events": [
+            "onClick"
+          ]
+        }
+      }
+    },
+    {
+      "objects": {
+        "lbConsultants": {
+          "type": "listbox",
+          "left": 20,
+          "top": 80,
+          "width": 740,
+          "height": 440,
+          "dataSource": "Form.consultants",
+          "listboxType": "collection",
+          "resizingMode": "legacy",
+          "rowHeight": "26px",
+          "verticalAlign": "middle",
+          "scrollbarHorizontal": "hidden",
+          "columns": [
+            {
+              "name": "no",
+              "dataSource": "This.consultantNo",
+              "width": 70,
+              "minWidth": 70,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_no",
+                "text": "ID"
+              },
+              "enterable": false
+            },
+            {
+              "name": "name",
+              "dataSource": "This.name",
+              "width": 170,
+              "minWidth": 120,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_name",
+                "text": "氏名"
+              },
+              "enterable": false
+            },
+            {
+              "name": "kana",
+              "dataSource": "This.nameKana",
+              "width": 170,
+              "minWidth": 120,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_kana",
+                "text": "氏名かな"
+              },
+              "enterable": false
+            },
+            {
+              "name": "age",
+              "dataSource": "This.age",
+              "width": 50,
+              "minWidth": 50,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_age",
+                "text": "年齢"
+              },
+              "dataSourceTypeHint": "integer",
+              "enterable": false
+            },
+            {
+              "name": "gender",
+              "dataSource": "This.gender",
+              "width": 50,
+              "minWidth": 50,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_gender",
+                "text": "性別"
+              },
+              "enterable": false
+            },
+            {
+              "name": "tel",
+              "dataSource": "This.tel",
+              "width": 150,
+              "minWidth": 110,
+              "truncateMode": "none",
+              "header": {
+                "name": "h_tel",
+                "text": "電話番号"
+              },
+              "enterable": false
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "method": "method.4dm",
+  "formClass": "ConsultantListForm"
+}
