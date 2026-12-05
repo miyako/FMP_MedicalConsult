@@ -4,7 +4,8 @@
 
 #DECLARE($entity : cs.ConsultationEntity)
 
-var $c := $entity.consultant
+var $c : cs.ConsultantEntity
+$c:= $entity.consultant
 If ($c=Null)
 	ALERT("相談者が見つかりません。")
 	return 

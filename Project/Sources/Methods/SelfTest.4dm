@@ -52,7 +52,8 @@ $detail.healthNotes:=$old
 $detail.save()
 
 // --- new consultant ------------------------------------------------------
-var $no:=NextConsultantNo()
+var $no : Integer
+$no:=NextConsultantNo()
 If ($no#11)
 	LOG EVENT(Into system standard outputs; "FAIL nextNo="+String($no))
 	$fails:=$fails+1

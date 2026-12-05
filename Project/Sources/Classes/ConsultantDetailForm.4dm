@@ -211,7 +211,8 @@ Function onRemoveConsultation()
 	If (This.selectedConsultation=Null)
 		return 
 	End if 
-	If (Not(CONFIRM("この相談記録を削除しますか？")))
+	CONFIRM("この相談記録を削除しますか？")
+	If (OK=0)
 		return 
 	End if 
 	var $st:=This.selectedConsultation.removeConsultation()
@@ -234,7 +235,8 @@ Function onRemoveIssue()
 	If (This.selectedIssue=Null)
 		return 
 	End if 
-	If (Not(CONFIRM("この課題を削除しますか？")))
+	CONFIRM("この課題を削除しますか？")
+	If (OK=0)
 		return 
 	End if 
 	var $st:=This.selectedIssue.removeIssue()

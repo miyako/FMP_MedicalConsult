@@ -55,7 +55,8 @@ Function onRemove()
 		return 
 	End if 
 	
-	If (Not(CONFIRM("「"+This.selected.name+"」を削除しますか？")))
+	CONFIRM("「"+This.selected.name+"」を削除しますか？")
+	If (OK=0)
 		return 
 	End if 
 	
