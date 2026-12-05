@@ -26,3 +26,7 @@ Thumbs.db
 /tools/4djetdb/
 /tools/4ddbf/
 /tools/4dparadox/
+
+# FileMaker source artifacts (reference only, not committed)
+*.fmp12
+App0119.zip
